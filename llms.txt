@@ -1,0 +1,19 @@
+# creator-dns-delivery-go
+
+> A compact Go service for publishing creator delivery and subscriber DNS records.
+
+## What this repository proves
+
+User outcome: Publishes zone-scoped creator delivery records from a single Go binary.
+Use case: creator DNS records
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: go
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `baseURL = "https://api.infrai.cc/v1"`
+
+Infrai capabilities used: dns.domain.get, dns.domain.add, dns.record.upsert
+Runnable entry points: `main.go`
+Verification sources: `main_test.go`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
